@@ -1,0 +1,670 @@
+Built from '6000.6/staging' branch; Version is '6000.6.11f1 (34837772f4f8) revision 3441527'; Using compiler version '194234433'; Build Type 'Release'
+OS: 'Windows 11  (10.0.26300) Professional' Language: 'en' Physical Memory: 16081 MB
+BatchMode: 1, IsHumanControllingUs: 0, StartBugReporterOnCrash: 0, Is64bit: 1
+System  architecture: x64
+Process architecture: x64
+Date: 2026-12-10T05:40:05Z
+
+COMMAND LINE ARGUMENTS:
+C:\Program Files\Unity\Hub\Editor\6000.6.11f1\Editor\Unity.exe
+-adb2
+-batchMode
+-noUpm
+-name
+AssetImportWorkerHW0
+-projectPath
+D:/Games/ball
+-logFile
+Logs/AssetImportWorkerHW0.log
+-srvPort
+49842
+-parentPid
+7236
+-analyticsCloudUserId
+anonymous
+-analyticsLocalProjectId
+1156777e6b8defb448de12b3c5ccaf5b
+-editorAnalyticsEnabled
+1
+-cbmEditorLicense
+e8a0c4572a67b8f4f865e56a81fda3edfba76ae2
+-cbmMachineId
+7NUhZQrTfaLbn3QhsMtyxrny+DM=
+-licensingIpc
+LicenseClient-Admin
+-noDiagnosticSwitchPersistentStore
+-job-worker-count
+5
+-background-job-worker-count
+8
+-asset-garbage-collectors
+1
+-force-d3d12
+-name
+AssetImport
+Successfully changed project path to: D:/Games/ball
+D:/Games/ball
+[UnityMemory] Configuration Parameters - Can be set up in boot.config
+    "memorysetup-temp-allocator-size-gi-baking-worker=262144"
+    "memorysetup-temp-allocator-size-gi-baking-worker=262144"
+    "memorysetup-temp-allocator-size-gi-baking-worker=262144"
+    "memorysetup-temp-allocator-size-gi-baking-worker=262144"
+    "memorysetup-temp-allocator-size-gi-baking-worker=262144"
+    "memorysetup-temp-allocator-size-nav-mesh-worker=65536"
+    "memorysetup-temp-allocator-size-audio-worker=65536"
+    "memorysetup-temp-allocator-size-cloud-worker=32768"
+    "memorysetup-temp-allocator-size-gfx=262144"
+    "memorysetup-remapper-allocator-initial-capacity=32768"
+    "memorysetup-temp-allocator-size-preload-manager=33554432"
+    "memorysetup-allocator-temp-initial-block-size-main=262144"
+    "memorysetup-allocator-temp-initial-block-size-worker=262144"
+    "memorysetup-temp-allocator-size-job-worker=262144"
+    "memorysetup-temp-allocator-size-background-worker=32768"
+    "memorysetup-bucket-allocator-granularity=16"
+    "memorysetup-bucket-allocator-bucket-count=8"
+    "memorysetup-bucket-allocator-block-size=33554432"
+    "memorysetup-bucket-allocator-block-count=8"
+    "memorysetup-main-allocator-block-size=16777216"
+    "memorysetup-thread-allocator-block-size=16777216"
+    "memorysetup-main-allocator-mimalloc-enabled=1"
+    "memorysetup-gfx-main-allocator-block-size=16777216"
+    "memorysetup-gfx-thread-allocator-block-size=16777216"
+    "memorysetup-cache-allocator-block-size=4194304"
+    "memorysetup-typetree-allocator-block-size=2097152"
+    "memorysetup-profiler-bucket-allocator-granularity=16"
+    "memorysetup-profiler-bucket-allocator-bucket-count=8"
+    "memorysetup-profiler-bucket-allocator-block-size=33554432"
+    "memorysetup-profiler-bucket-allocator-block-count=8"
+    "memorysetup-profiler-allocator-block-size=16777216"
+    "memorysetup-profiler-editor-allocator-block-size=1048576"
+    "memorysetup-temp-allocator-size-main=16777216"
+    "memorysetup-job-temp-allocator-block-size=2097152"
+    "memorysetup-job-temp-allocator-block-size-background=1048576"
+    "memorysetup-job-temp-allocator-reduction-small-platforms=262144"
+Player connection [20280]  Target information:
+
+Player connection [20280]  * "[IP] 192.168.1.14 [Port] 0 [Flags] 2 [Guid] 222275690 [EditorId] 222275690 [Version] 1048832 [Id] WindowsEditor(7,DESKTOP-7D32PFD) [Debug] 1 [PackageName] WindowsEditor [ProjectName] Editor" 
+
+Player connection [20280] Host joined multi-casting on [225.0.0.222:54997]...
+Player connection [20280] Host joined alternative multi-casting on [225.0.0.222:34997]...
+JobSystem: Creating JobQueue using job-worker-count value 5
+Input System module state changed to: Initialized.
+[Physics::Module] Initialized fallback backend.
+[Physics::Module] Id: 0xdecafbad
+Library Redirect Path: Library/
+Initialising UDS system complete:
+  - System type: Client
+  - Resource namespace: 908d6daf2d30870076beaf8ae94ab923
+  - Shared memory size: 1073741824
+  - Command buffer id: 1052576
+  - Command buffer size: 8192
+  - Hashmap size: 4194304
+  - Service connected: true
+  - Service working directory: Library/DataStore/
+[Physics::Module] Selected backend (deferred post-plugins).
+[Physics::Module] Name: PhysX
+[Physics::Module] Id: 0xf2b8ea05
+[Physics::Module] SDK Version: 4.1.2
+[Physics::Module] Integration Version: 1.0.0
+[Physics::Module] Threading Mode: Multi-Threaded
+Initialize engine version: 6000.6.11f1 (34837772f4f8)
+[EntityIdStore] init: VM path (explicit commit), pageSize=4096, blockCount=262144, entitiesPerBlock=1024, blocksPerSlotPage=0, slots reserved=4294967296 bytes
+[Subsystems] Discovering subsystems at path C:/Program Files/Unity/Hub/Editor/6000.6.11f1/Editor/Data/Resources/UnitySubsystems
+[Subsystems] Discovering subsystems at path D:/Games/ball/Assets
+Forcing GfxDevice: Direct3D 12
+GfxDevice: creating device client; kGfxThreadingModeNonThreaded
+d3d12: failed to query info queue interface (0x80004002).
+Direct3D:
+    Version:         Direct3D 12 [level 12.1]
+    Renderer:        Intel(R) Iris(R) Xe Graphics (ID=0x46a8)
+    Vendor:          Intel
+    VRAM:            8040 MB
+    App VRAM Budget: 7382 MB
+    Driver:          32.0.101.7026
+    Unified Memory Architecture
+    Cache Coherent UMA
+Initialize mono
+Mono path[0] = 'C:/Program Files/Unity/Hub/Editor/6000.6.11f1/Editor/Data/Managed'
+Mono path[1] = 'C:/Program Files/Unity/Hub/Editor/6000.6.11f1/Editor/Data/BCLExtensions/runtime/netstandard2.1'
+Mono path[2] = 'C:/Program Files/Unity/Hub/Editor/6000.6.11f1/Editor/Data/MonoBleedingEdge/lib/mono/unityjit-win32'
+Mono config path = 'C:/Program Files/Unity/Hub/Editor/6000.6.11f1/Editor/Data/MonoBleedingEdge/etc'
+Using monoOptions --debugger-agent=transport=dt_socket,embedding=1,server=y,suspend=n,address=127.0.0.1:56412
+CodeReloadManager initialized
+Begin MonoManager ReloadAssembly
+Registering precompiled unity dll's ...
+Register platform support module: C:/Program Files/Unity/Hub/Editor/6000.6.11f1/Editor/Data/PlaybackEngines/WebGLSupport/UnityEditor.WebGL.Extensions.dll
+Register platform support module: C:/Program Files/Unity/Hub/Editor/6000.6.11f1/Editor/Data/PlaybackEngines/WindowsStandaloneSupport/UnityEditor.WindowsStandalone.Extensions.dll
+[Licensing::Module] Connecting to the Unity Licensing Client...
+[Licensing::IpcConnector] Successfully connected to: "LicenseClient-Admin" at "2026-12-10T05:40:06.6402197Z"
+[Licensing::Client] Code 10 while verifying Licensing Client signature (process Id: 13596, path: "C:/Program Files/WindowsApps/UnityTechnologies.UnityHub_4.0.2.65535_x64__2vrhnee42bhxm/app/UnityLicensingClient_V1/Unity.Licensing.Client.exe")
+[Licensing::Module] LicensingClient has failed validation; ignoring
+[Licensing::Client] Handshaking with LicensingClient:
+  Version:                 1.19.0+4cc3dda
+  Session Id:              98b7aff8db2745e7896d574300a9c251
+  Correlation Id:          808d38ef23a1e0e6bc85646cad9e5f2f
+  External correlation Id: 6399141386140837851
+  Machine Id:              7NUhZQrTfaLbn3QhsMtyxrny+DM=
+[Licensing::Module] Successfully connected to LicensingClient on channel: "LicenseClient-Admin" (connect: 0.00s, validation: 0.00s, handshake: 0.08s)
+[Licensing::IpcConnector] Successfully connected to: "LicenseClient-Admin-notifications" at "2026-12-10T05:40:06.7281572Z"
+[Licensing::Module] The re-connection attempt was successful.
+[Licensing::Client] Successfully resolved entitlement details
+[Licensing::Module] License group:
+  Id: 13470009262540-UnityPersXXXX
+  Product: Unity Personal
+  Type: Assigned
+  Expiration: Unlimited
+Register platform support module: C:/Program Files/Unity/Hub/Editor/6000.6.11f1/Editor/Data/PlaybackEngines/AndroidPlayer/UnityEditor.Android.Extensions.dll
+Registered in 0.095834 seconds.
+Native extension for Android target not found
+Native extension for WindowsStandalone target not found
+Native extension for WebGL target not found
+Package Manager log level set to [2]
+[Package Manager] Failed to launch server process. Reason: Unity was launched with the -noUpm command-line argument
+[Package Manager] Unable to send message (not connected to server process).
+[Package Manager] Cannot connect to Unity Package Manager local server
+ScheduleIndexationOnStartup MainProcess:False IndexOnStartup:True
+Scripting: successfully reloaded assembly
+- Finished resetting the current domain, in  0.980 seconds
+Domain Reload Profiling: 2223ms
+	BeginReloadAssembly (271ms)
+	RebuildCommonClasses (9ms)
+	RebuildNativeTypeToScriptingClass (25ms)
+	initialDomainReloadingComplete (217ms)
+	LoadAllAssembliesAndSetupDomain (716ms)
+		LoadAssemblies (266ms)
+		TypeCache.Refresh (514ms)
+			TypeCache.ScanAssembly (485ms)
+		AnalyzeDomain (1ms)
+	FinalizeReload (985ms)
+		SetupLoadedEditorAssemblies (0ms)
+			InitializePlatformSupportModulesInManaged (19ms)
+			BeforeProcessingInitializeOnLoad (228ms)
+			ProcessInitializeOnLoadAttributes (187ms)
+			ProcessInitializeOnLoadMethodAttributes (393ms)
+Initializing Unity extensions:
+[Licensing::Client] Successfully resolved entitlement details
+========================================================================
+Worker process is ready to serve import requests
+Import Worker Mode flag is 0x00
+Begin MonoManager ReloadAssembly
+Native extension for Android target not found
+Native extension for WindowsStandalone target not found
+Native extension for WebGL target not found
+[Package Manager] Failed to launch server process. Reason: Unity was launched with the -noUpm command-line argument
+[Package Manager] Unable to send message (not connected to server process).
+[Package Manager] Cannot connect to Unity Package Manager local server
+ScheduleIndexationOnStartup MainProcess:False IndexOnStartup:True
+Scripting: successfully reloaded assembly
+- Finished resetting the current domain, in  1.202 seconds
+Domain Reload Profiling: 2316ms
+	BeginReloadAssembly (452ms)
+		DisableScriptedObjects (26ms)
+		CreateAndSetChildDomain (58ms)
+	RebuildCommonClasses (24ms)
+	RebuildNativeTypeToScriptingClass (35ms)
+	initialDomainReloadingComplete (96ms)
+	LoadAllAssembliesAndSetupDomain (504ms)
+		LoadAssemblies (467ms)
+		TypeCache.Refresh (68ms)
+			TypeCache.ScanAssembly (47ms)
+		AnalyzeDomain (18ms)
+			BuildScriptInfoCaches (13ms)
+	FinalizeReload (1204ms)
+		SetupLoadedEditorAssemblies (0ms)
+			LogAssemblyErrors (3ms)
+			InitializePlatformSupportModulesInManaged (17ms)
+			BeforeProcessingInitializeOnLoad (405ms)
+			ProcessInitializeOnLoadAttributes (186ms)
+			ProcessInitializeOnLoadMethodAttributes (113ms)
+			AfterProcessingInitializeOnLoad (24ms)
+			EditorAssembliesLoaded (3ms)
+		AwakeInstancesAfterBackupRestoration (22ms)
+AcceleratorClientConnectionCallback - disconnected - :0
+Launched and connected shader compiler UnityShaderCompiler.exe after 0.02 seconds
+Unloading 1 Unused Serialized files (Serialized files now loaded: 0)
+Unloading 886 unused Assets / (345.1 KB). Loaded Objects now: 1581.
+Memory consumption went from 194.5 MB to 194.1 MB.
+Total: 11.184900 ms (FindLiveObjects: 0.376400 ms CreateObjectMapping: 0.088400 ms MarkObjects: 9.870100 ms  DeleteObjects: 0.564800 ms)
+
+========================================================================
+Received Prepare
+AcceleratorClientConnectionCallback - disconnected - :0
+Unloading 1 Unused Serialized files (Serialized files now loaded: 0)
+Unloading 1 unused Assets / (37.2 KB). Loaded Objects now: 1581.
+Memory consumption went from 193.6 MB to 193.6 MB.
+Total: 8.179300 ms (FindLiveObjects: 0.401700 ms CreateObjectMapping: 0.060600 ms MarkObjects: 7.327600 ms  DeleteObjects: 0.166800 ms)
+
+Prepare: number of updated asset objects reloaded= 0
+========================================================================
+Received Import Request.
+  Time of request: 2026-12-10T05:40:12.6617159Z
+  Time since last request: 213.24385899999999 seconds.
+  importAddress: GUID: 33ea96a359dbdc94b967eea60e5ff5a6 - Path: Assets/Resources/Audio/real_strike_crash_2.wav - Importer: ScriptedImporter/UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B
+Importing 'GUID: 33ea96a359dbdc94b967eea60e5ff5a6 - Path: Assets/Resources/Audio/real_strike_crash_2.wav - Importer: ScriptedImporter/UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B' with importer (ScriptedImporter : UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B)
+Imported 'GUID: 33ea96a359dbdc94b967eea60e5ff5a6' -> (Import Result ID: '350d33693566ae1fd8fd751d30be0329') in 0.247 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=77064934e943e6c1dfcaa43621097812 DependenciesID=d5d299d6bdbe75cf036f99ee2d1895ce StaticDependenciesID=ce5fa9f9accdfd05829e5238644f16cd 
+Number of updated asset objects reloaded before import = 0
+Number of asset objects unloaded after import = 1
+========================================================================
+Received Import Request.
+  Time of request: 2026-12-10T05:40:12.9263552Z
+  Time since last request: 0.0145864 seconds.
+  importAddress: GUID: 911226237b2ad2d49ac39add009dbeec - Path: Assets/Resources/Audio/voice_gutter.wav - Importer: ScriptedImporter/UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B
+Importing 'GUID: 911226237b2ad2d49ac39add009dbeec - Path: Assets/Resources/Audio/voice_gutter.wav - Importer: ScriptedImporter/UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B' with importer (ScriptedImporter : UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B)
+Imported 'GUID: 911226237b2ad2d49ac39add009dbeec' -> (Import Result ID: '8dd2b7c60ac74f622c8dcb10d244f0ac') in 0.011 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=b8eef52adce2c2b9ecb59ed884da795b DependenciesID=588cbcd060750e9f1cdb81fdae19a8a7 StaticDependenciesID=d831ef8c65fda5d70dc2819b94e8d6ec 
+Number of updated asset objects reloaded before import = 0
+Number of asset objects unloaded after import = 1
+========================================================================
+Received Import Request.
+  Time of request: 2026-12-10T05:40:12.9383817Z
+  Time since last request: 0.0007404 seconds.
+  importAddress: GUID: 77f2f233ca524f34bb6411e345333714 - Path: Assets/Scripts/BowlingNetClient.cs - Importer: ScriptedImporter/UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B
+Importing 'GUID: 77f2f233ca524f34bb6411e345333714 - Path: Assets/Scripts/BowlingNetClient.cs - Importer: ScriptedImporter/UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B' with importer (ScriptedImporter : UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B)
+Imported 'GUID: 77f2f233ca524f34bb6411e345333714' -> (Import Result ID: '8dbcbfd66139b4e887d0259ba54c91e1') in 0.025 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=d89def9e8307c5ccfb322f8cb6aa8c65 DependenciesID=ed21e1faa49d6af231e02ef84aab9040 StaticDependenciesID=c6389b69f028ec3efac47df9518d6fd8 
+Number of updated asset objects reloaded before import = 0
+Number of asset objects unloaded after import = 0
+========================================================================
+Received Import Request.
+  Time of request: 2026-12-10T05:40:12.9645174Z
+  Time since last request: 0.0007359 seconds.
+  importAddress: GUID: 1c93a74eb4ef4e141be3c369cb85de66 - Path: Assets/Resources/Audio/real_strike_crash_3.wav - Importer: ScriptedImporter/UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B
+Importing 'GUID: 1c93a74eb4ef4e141be3c369cb85de66 - Path: Assets/Resources/Audio/real_strike_crash_3.wav - Importer: ScriptedImporter/UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B' with importer (ScriptedImporter : UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B)
+Imported 'GUID: 1c93a74eb4ef4e141be3c369cb85de66' -> (Import Result ID: '420ce51a3f876e4b6ac50b296368af90') in 0.007 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=e6c14273f257d8fc5b7152f9bea6957a DependenciesID=71ec37270799e7dc2d51fcb5530e5416 StaticDependenciesID=24ef968abdda86e346d53dedeee4e78f 
+Number of updated asset objects reloaded before import = 0
+Number of asset objects unloaded after import = 1
+========================================================================
+Received Import Request.
+  Time of request: 2026-12-10T05:40:12.973022Z
+  Time since last request: 0.0005965 seconds.
+  importAddress: GUID: 5df4d056b5459cd4bb2271176a282de5 - Path: Assets/Resources/Audio/real_crowd_spare.wav - Importer: ScriptedImporter/UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B
+Importing 'GUID: 5df4d056b5459cd4bb2271176a282de5 - Path: Assets/Resources/Audio/real_crowd_spare.wav - Importer: ScriptedImporter/UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B' with importer (ScriptedImporter : UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B)
+Imported 'GUID: 5df4d056b5459cd4bb2271176a282de5' -> (Import Result ID: 'ba92eddd919b92a7db1a527b422fdb5d') in 0.006 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=65c50a87953c12a075c3638d6b0b0873 DependenciesID=cb9c1ad9694826b911e2556899373787 StaticDependenciesID=ff94abdaa327f80e1eb85a632b26ee41 
+Number of updated asset objects reloaded before import = 0
+Number of asset objects unloaded after import = 1
+========================================================================
+Received Import Request.
+  Time of request: 2026-12-10T05:40:12.9802336Z
+  Time since last request: 0.0005761 seconds.
+  importAddress: GUID: 22e6f2a1df920d842ae3ecf7e7b28f54 - Path: Assets/Resources/Audio/real_gutter_roll_loop.wav - Importer: ScriptedImporter/UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B
+Importing 'GUID: 22e6f2a1df920d842ae3ecf7e7b28f54 - Path: Assets/Resources/Audio/real_gutter_roll_loop.wav - Importer: ScriptedImporter/UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B' with importer (ScriptedImporter : UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B)
+Imported 'GUID: 22e6f2a1df920d842ae3ecf7e7b28f54' -> (Import Result ID: '04526acd7ac460512ac78b8796ce1048') in 0.006 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=d5ba9d89548546d4859b4af699f85906 DependenciesID=19a0d55ed854d7ca514860f2686d66a4 StaticDependenciesID=0efb502871be9a0a02796525a66413e1 
+Number of updated asset objects reloaded before import = 0
+Number of asset objects unloaded after import = 1
+========================================================================
+Received Import Request.
+  Time of request: 2026-12-10T05:40:12.9874032Z
+  Time since last request: 0.0006417 seconds.
+  importAddress: GUID: 7643429869c4ee148a23bbb618f38e82 - Path: Assets/Resources/Audio/real_pins_burst.wav - Importer: ScriptedImporter/UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B
+Importing 'GUID: 7643429869c4ee148a23bbb618f38e82 - Path: Assets/Resources/Audio/real_pins_burst.wav - Importer: ScriptedImporter/UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B' with importer (ScriptedImporter : UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B)
+Imported 'GUID: 7643429869c4ee148a23bbb618f38e82' -> (Import Result ID: 'e3a2cd711e99fb78724484ed8800c278') in 0.011 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=b164886969bfae704196f1777c7c3e58 DependenciesID=c17fdbaa36886c539a68bafd959b8090 StaticDependenciesID=3c7c58eb2e00766d4b6076a6f95ff535 
+Number of updated asset objects reloaded before import = 0
+Number of asset objects unloaded after import = 1
+========================================================================
+Received Import Request.
+  Time of request: 2026-12-10T05:40:12.9987881Z
+  Time since last request: 0.0004896 seconds.
+  importAddress: GUID: 1309162f1cd54934384bfe1517e3231e - Path: Assets/Scripts/BowlingUI.cs - Importer: ScriptedImporter/UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B
+Importing 'GUID: 1309162f1cd54934384bfe1517e3231e - Path: Assets/Scripts/BowlingUI.cs - Importer: ScriptedImporter/UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B' with importer (ScriptedImporter : UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B)
+Imported 'GUID: 1309162f1cd54934384bfe1517e3231e' -> (Import Result ID: 'be12fbe1905378d9f472852dd1347065') in 0.003 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=047b432d0a74cc11c23867b9529f7c00 DependenciesID=34ad4d366156efff762ae7f790ad3024 StaticDependenciesID=183e74c8e169a86d7a0e90add72d4369 
+Number of updated asset objects reloaded before import = 0
+Number of asset objects unloaded after import = 0
+========================================================================
+Received Import Request.
+  Time of request: 2026-12-10T05:40:13.0027976Z
+  Time since last request: 0.0006758 seconds.
+  importAddress: GUID: ec06934bffdc30246a5953fce4a1b817 - Path: Assets/Resources/Audio/real_crowd_applause.wav - Importer: ScriptedImporter/UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B
+Importing 'GUID: ec06934bffdc30246a5953fce4a1b817 - Path: Assets/Resources/Audio/real_crowd_applause.wav - Importer: ScriptedImporter/UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B' with importer (ScriptedImporter : UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B)
+Imported 'GUID: ec06934bffdc30246a5953fce4a1b817' -> (Import Result ID: 'e80d3ba2530c75793fe03658a4ccd1e8') in 0.007 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=33ea1556742baff5d6cd8dc589321033 DependenciesID=9370178e95c96aeb0ffaa8c498eb8a0c StaticDependenciesID=a66e88f42c7a31fba1b9c9cdd6990f86 
+Number of updated asset objects reloaded before import = 0
+Number of asset objects unloaded after import = 1
+========================================================================
+Received Import Request.
+  Time of request: 2026-12-10T05:40:13.0113001Z
+  Time since last request: 0.0006878 seconds.
+  importAddress: GUID: 1aa7c294a358676408dad2eff6da42ba - Path: Assets/Resources/Audio/real_pin_knock_1.wav - Importer: ScriptedImporter/UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B
+Importing 'GUID: 1aa7c294a358676408dad2eff6da42ba - Path: Assets/Resources/Audio/real_pin_knock_1.wav - Importer: ScriptedImporter/UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B' with importer (ScriptedImporter : UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B)
+Imported 'GUID: 1aa7c294a358676408dad2eff6da42ba' -> (Import Result ID: '150de9cc4b5cb59b2cb3993bd6ad2ad8') in 0.011 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=552f281518d9ab1e306f0ec71d3cb12e DependenciesID=4e8a137e10d2c7343a56ce26a6fb4ff4 StaticDependenciesID=d465268cf9e41363fe6c524da495cad3 
+Number of updated asset objects reloaded before import = 0
+Number of asset objects unloaded after import = 1
+========================================================================
+Received Import Request.
+  Time of request: 2026-12-10T05:40:13.0238275Z
+  Time since last request: 0.0007348 seconds.
+  importAddress: GUID: 64463bee8849d21479f90163f3911f20 - Path: Assets/Resources/Audio/real_ball_loft_alt.wav - Importer: ScriptedImporter/UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B
+Importing 'GUID: 64463bee8849d21479f90163f3911f20 - Path: Assets/Resources/Audio/real_ball_loft_alt.wav - Importer: ScriptedImporter/UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B' with importer (ScriptedImporter : UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B)
+Imported 'GUID: 64463bee8849d21479f90163f3911f20' -> (Import Result ID: '36185de76afc9dc501a3d4a1f0aeda01') in 0.006 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=6e8e0e163c8e32537ec136a66d3e1c70 DependenciesID=9f7886ba32e5dfb5139b4e0a662143e8 StaticDependenciesID=fb14ff9f44cf9a326ca315551a598d5e 
+Number of updated asset objects reloaded before import = 0
+Number of asset objects unloaded after import = 1
+========================================================================
+Received Import Request.
+  Time of request: 2026-12-10T05:40:13.0309156Z
+  Time since last request: 0.0006743 seconds.
+  importAddress: GUID: 46417904f65ddcf4cb079c68b0a89861 - Path: Assets/Resources/Audio/real_crowd_strike.wav - Importer: ScriptedImporter/UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B
+Importing 'GUID: 46417904f65ddcf4cb079c68b0a89861 - Path: Assets/Resources/Audio/real_crowd_strike.wav - Importer: ScriptedImporter/UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B' with importer (ScriptedImporter : UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B)
+Imported 'GUID: 46417904f65ddcf4cb079c68b0a89861' -> (Import Result ID: '21b4b2e50e16f4a13bf4b711f3fba852') in 0.007 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=55f4c0ab87da0e1a3b6135d2009d7162 DependenciesID=4a85fb1581ae0086e929c9e5bc27b36a StaticDependenciesID=75d6ad1c6e6136c85b3d2a61fea4e275 
+Number of updated asset objects reloaded before import = 0
+Number of asset objects unloaded after import = 1
+========================================================================
+Received Import Request.
+  Time of request: 2026-12-10T05:40:13.0384155Z
+  Time since last request: 0.0005749 seconds.
+  importAddress: GUID: fcfec5f25732e54449ebd31cc89cb09f - Path: Assets/Editor/BowlingPhysicsTestRunner.cs - Importer: ScriptedImporter/UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B
+Importing 'GUID: fcfec5f25732e54449ebd31cc89cb09f - Path: Assets/Editor/BowlingPhysicsTestRunner.cs - Importer: ScriptedImporter/UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B' with importer (ScriptedImporter : UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B)
+Imported 'GUID: fcfec5f25732e54449ebd31cc89cb09f' -> (Import Result ID: 'c99c2d09a476be7e92f9eba8abaeaf5e') in 0.004 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=e639f0108d1a1d65d934da280ddca6f5 DependenciesID=335e058d2012d80b7570a60060560c96 StaticDependenciesID=22cba7bc026905e315dce9aadc3357bf 
+Number of updated asset objects reloaded before import = 0
+Number of asset objects unloaded after import = 0
+========================================================================
+Received Import Request.
+  Time of request: 2026-12-10T05:40:13.043462Z
+  Time since last request: 0.0008042 seconds.
+  importAddress: GUID: 57fb510ed9d23d64eb198cbf20152b4d - Path: Assets/Resources/Audio/real_ball_roll_loop.wav - Importer: ScriptedImporter/UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B
+Importing 'GUID: 57fb510ed9d23d64eb198cbf20152b4d - Path: Assets/Resources/Audio/real_ball_roll_loop.wav - Importer: ScriptedImporter/UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B' with importer (ScriptedImporter : UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B)
+Imported 'GUID: 57fb510ed9d23d64eb198cbf20152b4d' -> (Import Result ID: '37ea7b57206c9cb2fdcfd5a3575c3510') in 0.006 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=bef9dcd3cc16bb0a352b18dbad59f0f5 DependenciesID=c698412fa20e11abc2b6a5dea5dfd867 StaticDependenciesID=39c4880a9807ccc87b09dbb17e4a51ae 
+Number of updated asset objects reloaded before import = 0
+Number of asset objects unloaded after import = 1
+========================================================================
+Received Import Request.
+  Time of request: 2026-12-10T05:40:13.0506182Z
+  Time since last request: 0.0006608 seconds.
+  importAddress: GUID: 00a07ac62d8f724478d27b2e23f1e63f - Path: Assets/Resources/Audio/voice_you_win.wav - Importer: ScriptedImporter/UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B
+Importing 'GUID: 00a07ac62d8f724478d27b2e23f1e63f - Path: Assets/Resources/Audio/voice_you_win.wav - Importer: ScriptedImporter/UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B' with importer (ScriptedImporter : UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B)
+Imported 'GUID: 00a07ac62d8f724478d27b2e23f1e63f' -> (Import Result ID: 'cc148d0c3e43955549e314c98d17ca34') in 0.007 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=d96fa2e78d82b9868bdfa44f3035866b DependenciesID=3ee4175e3f6d3c76912010d1db0d3be9 StaticDependenciesID=40a7f5a0f7e4aa3d862319c02fdbb1eb 
+Number of updated asset objects reloaded before import = 0
+Number of asset objects unloaded after import = 1
+========================================================================
+Received Import Request.
+  Time of request: 2026-12-10T05:40:13.0590375Z
+  Time since last request: 0.000769 seconds.
+  importAddress: GUID: a36059851a86021469fb3d436b272f86 - Path: Assets/Scripts/BowlingData.cs - Importer: ScriptedImporter/UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B
+Importing 'GUID: a36059851a86021469fb3d436b272f86 - Path: Assets/Scripts/BowlingData.cs - Importer: ScriptedImporter/UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B' with importer (ScriptedImporter : UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B)
+Imported 'GUID: a36059851a86021469fb3d436b272f86' -> (Import Result ID: '6031a4c8157bb667261a3efe4999e628') in 0.003 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=3ed00a2468eba79b5f4ad720e43f02fe DependenciesID=d6e24c4c64c909c68b71ae14a7780186 StaticDependenciesID=9f3fa7ec033689f81cff04740ba4b329 
+Number of updated asset objects reloaded before import = 0
+Number of asset objects unloaded after import = 0
+========================================================================
+Received Import Request.
+  Time of request: 2026-12-10T05:40:13.0634852Z
+  Time since last request: 0.0007415 seconds.
+  importAddress: GUID: c9d6b8e2dc2503c4b963821f10c469e4 - Path: Assets/Resources/Audio/voice_tie.wav - Importer: ScriptedImporter/UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B
+Importing 'GUID: c9d6b8e2dc2503c4b963821f10c469e4 - Path: Assets/Resources/Audio/voice_tie.wav - Importer: ScriptedImporter/UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B' with importer (ScriptedImporter : UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B)
+Imported 'GUID: c9d6b8e2dc2503c4b963821f10c469e4' -> (Import Result ID: '334341e1c461a65fe832059e19655875') in 0.007 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=da2dd948a45e2c58a07d68a0db3370c6 DependenciesID=308a06d48ee11728c5ff566900677185 StaticDependenciesID=6f1b67ba9064f0470d22b5f0d2995401 
+Number of updated asset objects reloaded before import = 0
+Number of asset objects unloaded after import = 1
+========================================================================
+Received Import Request.
+  Time of request: 2026-12-10T05:40:13.071176Z
+  Time since last request: 0.0008192 seconds.
+  importAddress: GUID: 917198acaa721bb49aa6aa50f3187369 - Path: Assets/Resources/Audio/voice_double.wav - Importer: ScriptedImporter/UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B
+Importing 'GUID: 917198acaa721bb49aa6aa50f3187369 - Path: Assets/Resources/Audio/voice_double.wav - Importer: ScriptedImporter/UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B' with importer (ScriptedImporter : UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B)
+Imported 'GUID: 917198acaa721bb49aa6aa50f3187369' -> (Import Result ID: '248278af86819e3b509c4298ae8df21c') in 0.006 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=14b7aff60aaf8797a51d737720220b79 DependenciesID=8acdd07bcb3a0876f0fc1674e0e9da7a StaticDependenciesID=4622d88cb717235023c850f1afbc0ea0 
+Number of updated asset objects reloaded before import = 0
+Number of asset objects unloaded after import = 1
+========================================================================
+Received Import Request.
+  Time of request: 2026-12-10T05:40:13.0785057Z
+  Time since last request: 0.0006962 seconds.
+  importAddress: GUID: 3e39c29bf75cd434998d767788c88a85 - Path: Assets/Resources/Audio/voice_spare.wav - Importer: ScriptedImporter/UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B
+Importing 'GUID: 3e39c29bf75cd434998d767788c88a85 - Path: Assets/Resources/Audio/voice_spare.wav - Importer: ScriptedImporter/UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B' with importer (ScriptedImporter : UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B)
+Imported 'GUID: 3e39c29bf75cd434998d767788c88a85' -> (Import Result ID: '64ebf6f4590becbb5ec44bb005201030') in 0.006 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=4763e5655d711a741493a565720cb64d DependenciesID=23ea4a0efb9afa13182c5298c2ebbdc5 StaticDependenciesID=46e230506c8664aed8933f8189a26c31 
+Number of updated asset objects reloaded before import = 0
+Number of asset objects unloaded after import = 1
+========================================================================
+Received Import Request.
+  Time of request: 2026-12-10T05:40:13.0856333Z
+  Time since last request: 0.0007834 seconds.
+  importAddress: GUID: 907df598d4759cf438a72910e5f10e17 - Path: Assets/Scripts/BowlingPhysics.cs - Importer: ScriptedImporter/UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B
+Importing 'GUID: 907df598d4759cf438a72910e5f10e17 - Path: Assets/Scripts/BowlingPhysics.cs - Importer: ScriptedImporter/UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B' with importer (ScriptedImporter : UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B)
+Imported 'GUID: 907df598d4759cf438a72910e5f10e17' -> (Import Result ID: 'd584f03e1722a7bfd95a96b385ab3d5a') in 0.003 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=dba4bfeb95a35a201467028da87c4c24 DependenciesID=b343734fd58403008573e0c6f779ab19 StaticDependenciesID=d4d7fae78f450998b2f01748d57f1a87 
+Number of updated asset objects reloaded before import = 0
+Number of asset objects unloaded after import = 0
+========================================================================
+Received Import Request.
+  Time of request: 2026-12-10T05:40:13.0899367Z
+  Time since last request: 0.0007263 seconds.
+  importAddress: GUID: df81efa558b73c34b9ae99a4da3a1957 - Path: Assets/Resources/Audio/real_crowd_aww.wav - Importer: ScriptedImporter/UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B
+Importing 'GUID: df81efa558b73c34b9ae99a4da3a1957 - Path: Assets/Resources/Audio/real_crowd_aww.wav - Importer: ScriptedImporter/UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B' with importer (ScriptedImporter : UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B)
+Imported 'GUID: df81efa558b73c34b9ae99a4da3a1957' -> (Import Result ID: '949f7dbcef7dd484b925500fb050ce95') in 0.004 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=67039ed3dcbca156fc020f36b036cc84 DependenciesID=53a14b9e4b9116da1affa86f033dafce StaticDependenciesID=e89191e88a6ad04e8e37058436cc1029 
+Number of updated asset objects reloaded before import = 0
+Number of asset objects unloaded after import = 1
+========================================================================
+Received Import Request.
+  Time of request: 2026-12-10T05:40:13.0953935Z
+  Time since last request: 0.0007392 seconds.
+  importAddress: GUID: 2bab90702da9c1040889a634a111ce73 - Path: Assets/Resources/Audio - Importer: ScriptedImporter/UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B
+Importing 'GUID: 2bab90702da9c1040889a634a111ce73 - Path: Assets/Resources/Audio - Importer: ScriptedImporter/UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B' with importer (ScriptedImporter : UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B)
+Imported 'GUID: 2bab90702da9c1040889a634a111ce73' -> (Import Result ID: 'db5edf6417a358a13640cb5b5eb0bb12') in 0.003 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=2f6f5b1fb6e717354def55774b437943 DependenciesID=e28f18d13419e589e0465404ae8e8172 StaticDependenciesID=c83b38bf15ce1071b3fd5d103ac074b8 
+Number of updated asset objects reloaded before import = 0
+Number of asset objects unloaded after import = 1
+========================================================================
+Received Import Request.
+  Time of request: 2026-12-10T05:40:13.0990837Z
+  Time since last request: 0.000756 seconds.
+  importAddress: GUID: 4310aa4204a12b648b92f1b170038cbf - Path: Assets/Editor/BowlingAudioVerifier.cs - Importer: ScriptedImporter/UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B
+Importing 'GUID: 4310aa4204a12b648b92f1b170038cbf - Path: Assets/Editor/BowlingAudioVerifier.cs - Importer: ScriptedImporter/UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B' with importer (ScriptedImporter : UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B)
+Imported 'GUID: 4310aa4204a12b648b92f1b170038cbf' -> (Import Result ID: 'c1c2a88a375f0e81e18934e30d7a6de2') in 0.004 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=7886961ca3a658e2c6f024345c9dae96 DependenciesID=9eabd8afc5f4d2f1d28c90f1302d050a StaticDependenciesID=9bc5314b56cfbf5a3f0df10752011c13 
+Number of updated asset objects reloaded before import = 0
+Number of asset objects unloaded after import = 0
+========================================================================
+Received Import Request.
+  Time of request: 2026-12-10T05:40:13.1041086Z
+  Time since last request: 0.0006267 seconds.
+  importAddress: GUID: f78a7cb20f5db10479c1b8b1fb6baa06 - Path: Assets/Resources/Audio/real_pin_knock_3.wav - Importer: ScriptedImporter/UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B
+Importing 'GUID: f78a7cb20f5db10479c1b8b1fb6baa06 - Path: Assets/Resources/Audio/real_pin_knock_3.wav - Importer: ScriptedImporter/UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B' with importer (ScriptedImporter : UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B)
+Imported 'GUID: f78a7cb20f5db10479c1b8b1fb6baa06' -> (Import Result ID: '70c54cea87f86646f8d16124d2c3f064') in 0.007 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=9c2d7be33105765369915ffe3eb9b6a1 DependenciesID=e4fa9152737f9ee897c5439f8c423a17 StaticDependenciesID=4cfc8e07c29a1e5b55f4059827e06b94 
+Number of updated asset objects reloaded before import = 0
+Number of asset objects unloaded after import = 1
+========================================================================
+Received Import Request.
+  Time of request: 2026-12-10T05:40:13.1118601Z
+  Time since last request: 0.0006528 seconds.
+  importAddress: GUID: fc26065cc06352a46a501048b2f065d8 - Path: Assets/Scripts/BowlingGraphics.cs - Importer: ScriptedImporter/UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B
+Importing 'GUID: fc26065cc06352a46a501048b2f065d8 - Path: Assets/Scripts/BowlingGraphics.cs - Importer: ScriptedImporter/UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B' with importer (ScriptedImporter : UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B)
+Imported 'GUID: fc26065cc06352a46a501048b2f065d8' -> (Import Result ID: 'fc87889422fd96ae35b54cfdbfde72d7') in 0.003 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=659483a9e015e45c205bc95899db429d DependenciesID=94ed014f7a329e68b4b597bd1b4e7b5f StaticDependenciesID=19313cfd068791af6c27c704478e2a89 
+Number of updated asset objects reloaded before import = 0
+Number of asset objects unloaded after import = 0
+========================================================================
+Received Import Request.
+  Time of request: 2026-12-10T05:40:13.1162818Z
+  Time since last request: 0.0007283 seconds.
+  importAddress: GUID: efd077c4bd816f9478adf5c8936a03ff - Path: Assets/Resources/Audio/voice_game_over.wav - Importer: ScriptedImporter/UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B
+Importing 'GUID: efd077c4bd816f9478adf5c8936a03ff - Path: Assets/Resources/Audio/voice_game_over.wav - Importer: ScriptedImporter/UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B' with importer (ScriptedImporter : UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B)
+Imported 'GUID: efd077c4bd816f9478adf5c8936a03ff' -> (Import Result ID: '2e2ed1064179f8256ae69b1a500205ca') in 0.006 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=00e206e9d3cb053c2f52c61a18c73c92 DependenciesID=ab7dcfbef98304a04a46c248d15f0b2d StaticDependenciesID=9f011f5091e35db28415df234ced252c 
+Number of updated asset objects reloaded before import = 0
+Number of asset objects unloaded after import = 1
+========================================================================
+Received Import Request.
+  Time of request: 2026-12-10T05:40:13.1230223Z
+  Time since last request: 0.0007374 seconds.
+  importAddress: GUID: 1e7edc3f3767f9f439904dc43c5b1e04 - Path: Assets/Resources/Audio/voice_miss.wav - Importer: ScriptedImporter/UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B
+Importing 'GUID: 1e7edc3f3767f9f439904dc43c5b1e04 - Path: Assets/Resources/Audio/voice_miss.wav - Importer: ScriptedImporter/UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B' with importer (ScriptedImporter : UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B)
+Imported 'GUID: 1e7edc3f3767f9f439904dc43c5b1e04' -> (Import Result ID: '571b7867d4500b830f2ab0f0bf6d329a') in 0.006 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=8f168fc464433785d819fa0635bee018 DependenciesID=428d99ebb2df0739df007490d3655258 StaticDependenciesID=70e39a75ba24290294a0692ff8b260f7 
+Number of updated asset objects reloaded before import = 0
+Number of asset objects unloaded after import = 1
+========================================================================
+Received Import Request.
+  Time of request: 2026-12-10T05:40:13.1297406Z
+  Time since last request: 0.0007234 seconds.
+  importAddress: GUID: 53a182010e0663b4ba08903c9a231d71 - Path: Assets/Resources/Audio/real_fanfare_win.wav - Importer: ScriptedImporter/UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B
+Importing 'GUID: 53a182010e0663b4ba08903c9a231d71 - Path: Assets/Resources/Audio/real_fanfare_win.wav - Importer: ScriptedImporter/UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B' with importer (ScriptedImporter : UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B)
+Imported 'GUID: 53a182010e0663b4ba08903c9a231d71' -> (Import Result ID: '7a6ebe53173b47bb79dae611c2494ceb') in 0.007 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=4ecc8f0f208b67091beec4d37f34bc5f DependenciesID=d32e174c27334cedcfb78cdca6cf02df StaticDependenciesID=d87360026272f3db53b1239de261221b 
+Number of updated asset objects reloaded before import = 0
+Number of asset objects unloaded after import = 1
+========================================================================
+Received Import Request.
+  Time of request: 2026-12-10T05:40:13.1374172Z
+  Time since last request: 0.0008381 seconds.
+  importAddress: GUID: 0eb36909c1b827b4bb4421bf0c8e7f49 - Path: Assets/Resources/Audio/real_alley_ambience_loop.wav - Importer: ScriptedImporter/UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B
+Importing 'GUID: 0eb36909c1b827b4bb4421bf0c8e7f49 - Path: Assets/Resources/Audio/real_alley_ambience_loop.wav - Importer: ScriptedImporter/UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B' with importer (ScriptedImporter : UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B)
+Imported 'GUID: 0eb36909c1b827b4bb4421bf0c8e7f49' -> (Import Result ID: '6165be188fed834d2ddad2353fbf93c2') in 0.006 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=92a31a0e4faf351c374f48920030db1d DependenciesID=3e137d50f3c19f5a738b14bc7f56288c StaticDependenciesID=61d52abd03297d2fee8a3693a210e2f7 
+Number of updated asset objects reloaded before import = 0
+Number of asset objects unloaded after import = 1
+========================================================================
+Received Import Request.
+  Time of request: 2026-12-10T05:40:13.1441141Z
+  Time since last request: 0.0006758 seconds.
+  importAddress: GUID: 8deeb26d0d55d8441b6d09dd16b88ab8 - Path: Assets/Scripts/BowlingWorld.cs - Importer: ScriptedImporter/UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B
+Importing 'GUID: 8deeb26d0d55d8441b6d09dd16b88ab8 - Path: Assets/Scripts/BowlingWorld.cs - Importer: ScriptedImporter/UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B' with importer (ScriptedImporter : UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B)
+Imported 'GUID: 8deeb26d0d55d8441b6d09dd16b88ab8' -> (Import Result ID: '5ea29110927d30b6fc80dd3661bceb9b') in 0.003 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=d2a9fcd0a9d1240afc1c69d735558607 DependenciesID=59c98485bf7a6a8fc45a5463da6cda04 StaticDependenciesID=b380f1f44e11613299b3d0645e551d74 
+Number of updated asset objects reloaded before import = 0
+Number of asset objects unloaded after import = 0
+========================================================================
+Received Import Request.
+  Time of request: 2026-12-10T05:40:13.1485292Z
+  Time since last request: 0.0008229 seconds.
+  importAddress: GUID: 38277a51f26f8f04b867d05e40d36343 - Path: Assets/Resources/Audio/voice_strike.wav - Importer: ScriptedImporter/UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B
+Importing 'GUID: 38277a51f26f8f04b867d05e40d36343 - Path: Assets/Resources/Audio/voice_strike.wav - Importer: ScriptedImporter/UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B' with importer (ScriptedImporter : UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B)
+Imported 'GUID: 38277a51f26f8f04b867d05e40d36343' -> (Import Result ID: '718a73c086f156147611f216e9657169') in 0.007 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=0e3cb59eb9c89d85fbe819a6ee2e519b DependenciesID=e93dd0db816399cb004d12acb404a288 StaticDependenciesID=9555f049d20f1595da40c901c60f3203 
+Number of updated asset objects reloaded before import = 0
+Number of asset objects unloaded after import = 1
+========================================================================
+Received Import Request.
+  Time of request: 2026-12-10T05:40:13.1562671Z
+  Time since last request: 0.0006402 seconds.
+  importAddress: GUID: 52eafff4f9bbc9e4f9e682c41378677a - Path: Assets/Resources - Importer: ScriptedImporter/UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B
+Importing 'GUID: 52eafff4f9bbc9e4f9e682c41378677a - Path: Assets/Resources - Importer: ScriptedImporter/UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B' with importer (ScriptedImporter : UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B)
+Imported 'GUID: 52eafff4f9bbc9e4f9e682c41378677a' -> (Import Result ID: 'bd961bf056edd78de3b23dee5429187c') in 0.005 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=de77b49abcce050e465027c8637bdabb DependenciesID=e3af2f0e391e331ff198979404dc1309 StaticDependenciesID=bd37916218df5acb098dc405d2115a73 
+Number of updated asset objects reloaded before import = 0
+Number of asset objects unloaded after import = 1
+========================================================================
+Received Import Request.
+  Time of request: 2026-12-10T05:40:13.1620138Z
+  Time since last request: 0.0007711 seconds.
+  importAddress: GUID: 206a6a88d197ab8458a4d8270e1fc712 - Path: Assets/Scripts/BowlingPhysicsDebugger.cs - Importer: ScriptedImporter/UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B
+Importing 'GUID: 206a6a88d197ab8458a4d8270e1fc712 - Path: Assets/Scripts/BowlingPhysicsDebugger.cs - Importer: ScriptedImporter/UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B' with importer (ScriptedImporter : UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B)
+Imported 'GUID: 206a6a88d197ab8458a4d8270e1fc712' -> (Import Result ID: 'd6b115dc0fd8608a51aa5f478129f077') in 0.003 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=dff5b4f5d2700138c42cf020328ca7a9 DependenciesID=68ce43ffaeaf520bdd2e6a787ea57e2f StaticDependenciesID=efa58ca7dbd2f2fbb9225c0eef0de534 
+Number of updated asset objects reloaded before import = 0
+Number of asset objects unloaded after import = 0
+========================================================================
+Received Import Request.
+  Time of request: 2026-12-10T05:40:13.1660701Z
+  Time since last request: 0.0010011 seconds.
+  importAddress: GUID: cdad8bdea5c82874299aada23881c34e - Path: Assets/Scripts/BowlingOnline.cs - Importer: ScriptedImporter/UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B
+Importing 'GUID: cdad8bdea5c82874299aada23881c34e - Path: Assets/Scripts/BowlingOnline.cs - Importer: ScriptedImporter/UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B' with importer (ScriptedImporter : UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B)
+Imported 'GUID: cdad8bdea5c82874299aada23881c34e' -> (Import Result ID: '191e9b8ed7cb85c8b3420014c9315e59') in 0.004 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=707b5571419893ccfc682750e4ead7ee DependenciesID=624caa9bd9358846d335638876d788a7 StaticDependenciesID=bbc62c141188ad5246c4028268d24647 
+Number of updated asset objects reloaded before import = 0
+Number of asset objects unloaded after import = 0
+========================================================================
+Received Import Request.
+  Time of request: 2026-12-10T05:40:13.1708216Z
+  Time since last request: 0.0005372 seconds.
+  importAddress: GUID: b10f277b18c61a2458c18143e875ea72 - Path: Assets/Resources/Audio/real_strike_crash_1.wav - Importer: ScriptedImporter/UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B
+Importing 'GUID: b10f277b18c61a2458c18143e875ea72 - Path: Assets/Resources/Audio/real_strike_crash_1.wav - Importer: ScriptedImporter/UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B' with importer (ScriptedImporter : UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B)
+Imported 'GUID: b10f277b18c61a2458c18143e875ea72' -> (Import Result ID: '826b07bd640781003f378be33dc8c262') in 0.005 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=6843ee70cad8e3a45be6a4f276515060 DependenciesID=b861be4e9ce006b91691d2995fe41b6d StaticDependenciesID=2273145802d213ed2615f60d65dfc002 
+Number of updated asset objects reloaded before import = 0
+Number of asset objects unloaded after import = 1
+========================================================================
+Received Import Request.
+  Time of request: 2026-12-10T05:40:13.1769433Z
+  Time since last request: 0.0005878 seconds.
+  importAddress: GUID: 34b604a5d4db4bb4f9b541090a46acf0 - Path: Assets/Scripts/BowlingGameManager.cs - Importer: ScriptedImporter/UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B
+Importing 'GUID: 34b604a5d4db4bb4f9b541090a46acf0 - Path: Assets/Scripts/BowlingGameManager.cs - Importer: ScriptedImporter/UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B' with importer (ScriptedImporter : UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B)
+Imported 'GUID: 34b604a5d4db4bb4f9b541090a46acf0' -> (Import Result ID: 'f60eae14aaadd644a2250ebdb1f1e91d') in 0.003 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=d67acf99e09ff019d2519173fd1c495e DependenciesID=a242893be725ecb1664ae6e6dbd29fda StaticDependenciesID=54780c18de27729acf43e80372857652 
+Number of updated asset objects reloaded before import = 0
+Number of asset objects unloaded after import = 0
+========================================================================
+Received Import Request.
+  Time of request: 2026-12-10T05:40:13.1806297Z
+  Time since last request: 0.0007848 seconds.
+  importAddress: GUID: d2fb671d2e20ded4ca6d4c730086cf2e - Path: Assets/Resources/Audio/voice_turkey.wav - Importer: ScriptedImporter/UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B
+Importing 'GUID: d2fb671d2e20ded4ca6d4c730086cf2e - Path: Assets/Resources/Audio/voice_turkey.wav - Importer: ScriptedImporter/UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B' with importer (ScriptedImporter : UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B)
+Imported 'GUID: d2fb671d2e20ded4ca6d4c730086cf2e' -> (Import Result ID: '5ca28477876d635228c689393b16408a') in 0.005 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=d9568021da30c5bfbf900f2123dd5ba9 DependenciesID=7a7231ba15a732e907a9bb5388d458df StaticDependenciesID=144fefe46d296c145ffca3e9459eb688 
+Number of updated asset objects reloaded before import = 0
+Number of asset objects unloaded after import = 1
+========================================================================
+Received Import Request.
+  Time of request: 2026-12-10T05:40:13.1867568Z
+  Time since last request: 0.0005625 seconds.
+  importAddress: GUID: 9746e975a6e0e4048a1b721d0b6f4a4a - Path: Assets/Scripts/BowlingPhysicsBodies.cs - Importer: ScriptedImporter/UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B
+Importing 'GUID: 9746e975a6e0e4048a1b721d0b6f4a4a - Path: Assets/Scripts/BowlingPhysicsBodies.cs - Importer: ScriptedImporter/UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B' with importer (ScriptedImporter : UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B)
+Imported 'GUID: 9746e975a6e0e4048a1b721d0b6f4a4a' -> (Import Result ID: 'd5c3a7875afea10614950f826312db92') in 0.004 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=3439ad266f7ea98b3ee84edc0aed858e DependenciesID=5b228b17391d91b59864ddcc13fc5f43 StaticDependenciesID=37c253a75f3b5a2bf0010b661ecd62b7 
+Number of updated asset objects reloaded before import = 0
+Number of asset objects unloaded after import = 0
+========================================================================
+Received Import Request.
+  Time of request: 2026-12-10T05:40:13.1913012Z
+  Time since last request: 0.0007168 seconds.
+  importAddress: GUID: 296d61e79ac395d488faa62374880e64 - Path: Assets/Scripts/BowlingAudio.cs - Importer: ScriptedImporter/UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B
+Importing 'GUID: 296d61e79ac395d488faa62374880e64 - Path: Assets/Scripts/BowlingAudio.cs - Importer: ScriptedImporter/UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B' with importer (ScriptedImporter : UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B)
+Imported 'GUID: 296d61e79ac395d488faa62374880e64' -> (Import Result ID: '5c7cc2274e5c450f301a13d541a17a21') in 0.003 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=64072932fd9cf1d719f1fc4d4212d576 DependenciesID=a0a1767af014bdb01df0b70a854f2d22 StaticDependenciesID=5ba59ef7ea849aac6352f36e879012e8 
+Number of updated asset objects reloaded before import = 0
+Number of asset objects unloaded after import = 0
+========================================================================
+Received Import Request.
+  Time of request: 2026-12-10T05:40:13.1955134Z
+  Time since last request: 0.0005462 seconds.
+  importAddress: GUID: 2859535e8c7980d4db438af36d622f0a - Path: Assets/Resources/Audio/real_ball_drop_throw.wav - Importer: ScriptedImporter/UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B
+Importing 'GUID: 2859535e8c7980d4db438af36d622f0a - Path: Assets/Resources/Audio/real_ball_drop_throw.wav - Importer: ScriptedImporter/UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B' with importer (ScriptedImporter : UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B)
+Imported 'GUID: 2859535e8c7980d4db438af36d622f0a' -> (Import Result ID: 'ec8b057e9837ff642069034517350875') in 0.009 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=5d5cab1f296347c246fe97c184363d1d DependenciesID=b40de0c1c93f6839f397bb1cfde23571 StaticDependenciesID=038af6c040a23b42a8ce3582a772a399 
+Number of updated asset objects reloaded before import = 0
+Number of asset objects unloaded after import = 1
+========================================================================
+Received Import Request.
+  Time of request: 2026-12-10T05:40:13.2053722Z
+  Time since last request: 0.0007118 seconds.
+  importAddress: GUID: 5ad0f1ea309f2194a8324fc47ef80266 - Path: Assets/Resources/Audio/voice_nice_shot.wav - Importer: ScriptedImporter/UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B
+Importing 'GUID: 5ad0f1ea309f2194a8324fc47ef80266 - Path: Assets/Resources/Audio/voice_nice_shot.wav - Importer: ScriptedImporter/UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B' with importer (ScriptedImporter : UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B)
+Imported 'GUID: 5ad0f1ea309f2194a8324fc47ef80266' -> (Import Result ID: '18cc9370c0197b1d5fc30fcf937b77ae') in 0.006 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=58b0ccef18d5e9731ddd4928168b3133 DependenciesID=031307391fdddab9b6c98f8a11dfa126 StaticDependenciesID=51df7b031c28c345c77c08c4c3501702 
+Number of updated asset objects reloaded before import = 0
+Number of asset objects unloaded after import = 1
+========================================================================
+Received Import Request.
+  Time of request: 2026-12-10T05:40:13.2124867Z
+  Time since last request: 0.0007506 seconds.
+  importAddress: GUID: 3744e1ffb46fde0499e002094fcbe47a - Path: Assets/Scripts/BowlingNetMessages.cs - Importer: ScriptedImporter/UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B
+Importing 'GUID: 3744e1ffb46fde0499e002094fcbe47a - Path: Assets/Scripts/BowlingNetMessages.cs - Importer: ScriptedImporter/UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B' with importer (ScriptedImporter : UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B)
+Imported 'GUID: 3744e1ffb46fde0499e002094fcbe47a' -> (Import Result ID: '2d2b63c30c1ef2e6af364dbd0562c1ed') in 0.004 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=1cc9256e6e6238bce4743c0dabd88c7a DependenciesID=d99ecf2f37655f914e03b2bc957dcb18 StaticDependenciesID=3438cad5af2afdc3ae6a619cd576e097 
+Number of updated asset objects reloaded before import = 0
+Number of asset objects unloaded after import = 0
+========================================================================
+Received Import Request.
+  Time of request: 2026-12-10T05:40:13.2174055Z
+  Time since last request: 0.0008444 seconds.
+  importAddress: GUID: 93a727e618c01e042a252d05e3a7c3c4 - Path: Assets/Resources/Audio/real_pin_knock_2.wav - Importer: ScriptedImporter/UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B
+Importing 'GUID: 93a727e618c01e042a252d05e3a7c3c4 - Path: Assets/Resources/Audio/real_pin_knock_2.wav - Importer: ScriptedImporter/UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B' with importer (ScriptedImporter : UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B)
+Imported 'GUID: 93a727e618c01e042a252d05e3a7c3c4' -> (Import Result ID: 'a6b104e73c13e0dd495c7eff1562209a') in 0.006 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=aa9e2cd8ac6688aa43e457e39b18c2d9 DependenciesID=f1e38c6524fba19934230f9ede1769d5 StaticDependenciesID=6f186db0b9c50ac49dc46188f2e927f9 
+Number of updated asset objects reloaded before import = 0
+Number of asset objects unloaded after import = 1
+========================================================================
+Received Prepare
+AcceleratorClientConnectionCallback - disconnected - :0
+Begin MonoManager ReloadAssembly
+Native extension for Android target not found
+Native extension for WindowsStandalone target not found
+Native extension for WebGL target not found
+[Package Manager] Failed to launch server process. Reason: Unity was launched with the -noUpm command-line argument
+[Package Manager] Unable to send message (not connected to server process).
+[Package Manager] Cannot connect to Unity Package Manager local server
+ScheduleIndexationOnStartup MainProcess:False IndexOnStartup:True
+Scripting: successfully reloaded assembly
+- Finished resetting the current domain, in  0.964 seconds
+Domain Reload Profiling: 2167ms
+	BeginReloadAssembly (493ms)
+		DisableScriptedObjects (34ms)
+		CreateAndSetChildDomain (71ms)
+	RebuildCommonClasses (23ms)
+	RebuildNativeTypeToScriptingClass (39ms)
+	initialDomainReloadingComplete (120ms)
+	LoadAllAssembliesAndSetupDomain (526ms)
+		LoadAssemblies (511ms)
+		TypeCache.Refresh (10ms)
+		AnalyzeDomain (7ms)
+			ResolveRequiredComponents (4ms)
+	FinalizeReload (967ms)
+		SetupLoadedEditorAssemblies (0ms)
+			LogAssemblyErrors (4ms)
+			InitializePlatformSupportModulesInManaged (22ms)
+			BeforeProcessingInitializeOnLoad (254ms)
+			ProcessInitializeOnLoadAttributes (190ms)
+			ProcessInitializeOnLoadMethodAttributes (96ms)
+			AfterProcessingInitializeOnLoad (18ms)
+		AwakeInstancesAfterBackupRestoration (21ms)
+Unloading 1 Unused Serialized files (Serialized files now loaded: 0)
+Unloading 884 unused Assets / (251.7 KB). Loaded Objects now: 1583.
+Memory consumption went from 194.9 MB to 194.6 MB.
+Total: 9.860900 ms (FindLiveObjects: 0.470600 ms CreateObjectMapping: 0.061200 ms MarkObjects: 8.616400 ms  DeleteObjects: 0.465700 ms)
+
+Prepare: number of updated asset objects reloaded= 0
+Editor requested this worker to shutdown with reason: Scaling down because of idle timeout
+AssetImportWorkerClient::OnTransportError - code=2 error=End of file
+AcceleratorClientConnectionCallback - disconnected - :0
+AssetImportWorker is now disconnected from the server
+Process exiting
+[ExitDontLaunchBugReporter] Exiting without the bug reporter. Application will exit with return code 0

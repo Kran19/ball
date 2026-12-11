@@ -1,0 +1,13 @@
+{
+  "name": "playzo-bowling-relay",
+  "version": "2.0.0",
+  "description": "Server-authoritative WebSocket multiplayer server for Playzo Bowling",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js",
+    "test": "node test_multiplayer.js"
+  },
+  "dependencies": {
+    "ws": "^8.18.0"
+  }
+}
